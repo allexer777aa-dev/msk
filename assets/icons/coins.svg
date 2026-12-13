@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D8B25C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wallet-icon lucide-wallet"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#DDB653" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="9" y="17" width="46" height="35" rx="5"></rect>
+  <path d="M9 23V15C9 12.8 10.8 11 13 11H47C49.2 11 51 12.8 51 15V17"></path>
+  <path d="M43 30H55V43H43C39.4 43 37 40.4 37 36.5C37 32.6 39.4 30 43 30Z"></path>
+  <circle cx="44" cy="36.5" r="1.5" fill="#DDB653" stroke="none"></circle>
+</svg>
